@@ -1,0 +1,115 @@
+[
+  {
+    "mmsi": "311000983",
+    "ship": "Valiant Lady",
+    "calls": [
+      {
+        "port": "Boston",
+        "arrival": "2026-09-21T08:00:00-04:00"
+      },
+      {
+        "port": "Portland, Maine",
+        "arrival": "2026-09-22T08:00:00-04:00"
+      },
+      {
+        "port": "Saint John",
+        "arrival": "2026-09-23T09:30:00-03:00"
+      },
+      {
+        "port": "Halifax",
+        "arrival": "2026-09-25T08:00:00-03:00"
+      },
+      {
+        "port": "New York",
+        "arrival": "2026-09-27T06:30:00-04:00"
+      }
+    ]
+  },
+  {
+    "mmsi": "311001259",
+    "ship": "Utopia of the Seas",
+    "calls": [
+      {
+        "port": "Port Canaveral",
+        "departure": "2026-09-28T16:00:00-04:00"
+      },
+      {
+        "port": "Nassau",
+        "arrival": "2026-09-29T09:00:00-04:00",
+        "departure": "2026-09-29T17:30:00-04:00"
+      },
+      {
+        "port": "CocoCay",
+        "arrival": "2026-09-30T07:00:00-04:00",
+        "departure": "2026-09-30T17:00:00-04:00"
+      },
+      {
+        "port": "Port Canaveral",
+        "arrival": "2026-10-02T06:00:00-04:00"
+      }
+    ]
+  },
+  {
+    "mmsi": "249193000",
+    "ship": "MSC World America",
+    "calls": [
+      {
+        "port": "Miami",
+        "departure": "2026-10-17T16:30:00-04:00"
+      },
+      {
+        "port": "Puerto Plata",
+        "arrival": "2026-10-18T09:00:00-04:00",
+        "departure": "2026-10-18T17:00:00-04:00"
+      },
+      {
+        "port": "San Juan",
+        "arrival": "2026-10-20T08:30:00-04:00"
+      },
+      {
+        "port": "Ocean Cay",
+        "arrival": "2026-10-20T07:00:00-04:00",
+        "departure": "2026-10-20T18:00:00-04:00"
+      },
+      {
+        "port": "Miami",
+        "arrival": "2026-10-21T07:00:00-04:00",
+        "departure": "2026-10-21T16:30:00-04:00"
+      }
+    ]
+  },
+  {
+    "mmsi": "311001056",
+    "ship": "Resilient Lady",
+    "calls": [
+      {
+        "port": "Miami",
+        "departure": "2026-11-08T17:00:00-05:00"
+      },
+      {
+        "port": "Puerto Plata",
+        "arrival": "2026-11-10T10:00:00-04:00",
+        "departure": "2026-11-10T19:00:00-04:00"
+      },
+      {
+        "port": "San Juan",
+        "arrival": "2026-11-11T13:00:00-04:00",
+        "departure": "2026-11-11T22:00:00-04:00"
+      },
+      {
+        "port": "Tortola",
+        "arrival": "2026-11-12T08:00:00-04:00",
+        "departure": "2026-11-12T18:00:00-04:00"
+      },
+      {
+        "port": "Bimini",
+        "arrival": "2026-11-15T09:00:00-05:00",
+        "departure": "2026-11-15T18:00:00-05:00"
+      },
+      {
+        "port": "Miami",
+        "arrival": "2026-11-16T06:30:00-05:00"
+      }
+    ]
+  }
+]

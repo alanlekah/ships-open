@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Ships Open — know when the casino and shops open after sailaway</title>
+  <meta name="description" content="Follow your cruise ship live and get a free phone alert when it sails, then when the casino and shops should open. No account needed." />
+  <meta property="og:title" content="Ships Open" />
+  <meta property="og:description" content="Know when the casino and shops open after your ship sails." />
+  <meta name="theme-color" content="#0b1a14" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="/static/style.css?v=16" />
+  <script src="/static/handoff.js?v=1"></script>
+</head>
+<body>
+  <div id="map"></div>
+  <div id="map-banner" hidden></div>
+  <aside class="panel" id="sheet">
+    <div class="sheet-handle" id="sheet-handle" role="slider" aria-label="Drag panel">
+      <div class="sheet-grip"></div>
+    </div>
+    <div class="sheet-body">
+      <header>
+        <div class="brand">Ships Open</div>
+        <p class="tag">Pick your ship. Get a ping when it leaves the pier, then when the casino and shops should open.</p>
+      </header>
+
+      <div class="track-bar" id="track-bar" hidden>
+        <span id="track-label">Tracking</span>
+        <button type="button" id="pause" class="ghost">Cancel</button>
+      </div>
+
+      <label>Ship
+        <input id="q" type="search" placeholder="World America, Scarlet Lady, or MMSI" autocomplete="off" enterkeyhint="search" />
+      </label>
+      <ul id="results" class="results" hidden></ul>
+      <p id="next-port" class="next-port"></p>
+
+      <div id="status" class="status muted">Pick a ship.</div>
+      <div id="elig" class="elig" hidden></div>
+      <dl id="stats" class="stats"></dl>
+      <p id="note" class="note"></p>
+
+      <form id="watch-form">
+        <label>Your alert channel (ntfy topic)
+          <input id="topic" name="topic" autocomplete="off" autocapitalize="off" spellcheck="false" />
+        </label>
+        <p class="hint">Alerts come through the free <a href="https://ntfy.sh/" target="_blank" rel="noopener">ntfy</a> app. Install it, then subscribe to <a id="ntfy-link" href="https://ntfy.sh/" target="_blank" rel="noopener">your topic</a>. Leave the box empty to use the one we made for you; anyone who knows a topic can read it, so keep it hard to guess.</p>
+        <label>server
+          <select id="server">
+            <option value="https://ntfy.sh">ntfy.sh</option>
+          </select>
+        </label>
+        <div class="row">
+          <button type="submit" id="watch-btn">Keep tracking</button>
+          <button type="button" id="test" class="ghost">Test ping</button>
+        </div>
+      </form>
+      <p class="hint">No account needed. Saved on this phone, and tracking keeps going on our side until you cancel, so you still get pinged with the tab closed.</p>
+
+      <h2>Your ships</h2>
+      <ul id="watches" class="watches"></ul>
+      <button type="button" id="device" class="ghost small">Use on another device</button>
+      <p id="ais" class="ais"></p>
+    </div>
+  </aside>
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/static/app.js?v=17"></script>
+</body>
+</html>

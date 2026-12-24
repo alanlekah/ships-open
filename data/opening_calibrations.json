@@ -1,0 +1,42 @@
+[
+  {
+    "route_id": "boston",
+    "ship": "Valiant Lady",
+    "observed_at": "2026-09-21T22:10:00-04:00",
+    "accuracy": "about",
+    "dist_to_land_nm": 9.53,
+    "avg_transit_speed_kt": 10.9,
+    "staff_lag_min": 0.0,
+    "crossing": {
+      "lat": 42.4135,
+      "lon": -70.7169,
+      "outbound_heading_deg": 75.0
+    },
+    "note": "Casino and shops seen opening at about 10:10 PM."
+  },
+  {
+    "route_id": "saint_john",
+    "ship": "Valiant Lady",
+    "observed_at": "2026-09-23T21:10:00-03:00",
+    "accuracy": "about",
+    "dist_to_land_nm": 5.75,
+    "avg_transit_speed_kt": 9.1,
+    "staff_lag_min": 0.0,
+    "note": "Tables opened at about 9:10 PM Atlantic, with the ship about 4.5 nm off Saint John."
+  },
+  {
+    "route_id": "canaveral",
+    "ship": "Utopia of the Seas",
+    "observed_at": "2026-09-28T17:04:00-04:00",
+    "accuracy": "about",
+    "dist_to_land_nm": 5.8,
+    "avg_transit_speed_kt": 13.0,
+    "staff_lag_min": 0.0,
+    "crossing": {
+      "lat": 28.3319,
+      "lon": -80.4720,
+      "outbound_heading_deg": 130.5
+    },
+    "note": "Tables opened at about 5:04 PM Eastern. The 5:01 PM countdown was right. The 3 nm land line was early; later 9 and 12 nm lines were late."
+  }
+]
